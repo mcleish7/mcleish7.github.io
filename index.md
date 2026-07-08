@@ -14,7 +14,7 @@ _ICML 2026 Workshop on Structured Probabilistic Inference & Generative Modeling_
 
 __Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence__ \\
 <b>Sean McLeish</b>, Ang Li, John Kirchenbauer, Dayal Singh Kalra, Brian R. Bartoldson, Bhavya Kailkhura, Avi Schwarzschild, Jonas Geiping, Tom Goldstein and Micah Goldblum \\
-_NeurIPS 2025 Workshop on Efficient Reasoning_ \\
+_COLM 2026_ \\
 [paper](https://arxiv.org/abs/2511.07384) | [code](https://github.com/mcleish7/retrofitting-recurrence) | [Hugging Face](https://huggingface.co/collections/tomg-group-umd/retrofitting-recurrence)
 
 __Gemstones: A Model Suite for Multi-Faceted Scaling Laws__ \\
