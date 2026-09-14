@@ -69,7 +69,3 @@ smcleish [ at ] umd [dot] edu
 Iribe Center, Office 2116  
 8125 Paint Branch Dr,  
 College Park, MD 20742
-
-<!-- <a href="https://www.easycounter.com/">
-<img src="https://www.easycounter.com/counter.php?ywen"
-border="0" alt="Web Site Hit Counters"></a> -->
