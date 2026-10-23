@@ -49,7 +49,7 @@ _ReScience Volume 9 Issue 2, Journal to Conference Track NeurIPS 2023_ \\
 
 ## Experience
 - **Summer 2026**, Machine Learning Research Intern, Tilde Research
-    - Co-created and ran [One Layer Deeper](https://blog.tilderesearch.com/blog/one-layer-deeper), a research competition on latent serial computation, with over 150 participants. [Write-up](https://www.coreauto.com/blog/what-the-models-learned-in-one-layer-deeper)
+    - Co-created and ran [One Layer Deeper](https://web.archive.org/web/20261003000035/https://blog.tilderesearch.com/blog/one-layer-deeper), a research competition on latent serial computation, with over 150 participants. [Write-up](https://www.coreauto.com/blog/what-the-models-learned-in-one-layer-deeper)
 - **Summer 2025**, Applied Research Intern, Capital One
 - **Spring 2025**, Spring into Quant Finance, G Research
 - **Summer 2022**, Summer Intern, Goldman Sachs
