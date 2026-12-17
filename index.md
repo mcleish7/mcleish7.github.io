@@ -8,12 +8,12 @@ I am Sean McLeish, a fourth year Computer Science PhD candidate at the Universit
 ## Selected Publications \[[Full List](https://scholar.google.com/citations?user=kFzOTY8AAAAJ&hl=en)\]
 __Library of Layers (LoL): Adaptively Ordering Transformer Layers at Runtime__ \\
 Abdellah Rahmani\*, <b>Sean McLeish\*</b>, Ang Li, Sanae Lotfi, Pascal Frossard and Micah Goldblum\\
-_Arxiv 2026_ \\
+_ICLR 2027_ \\
 [paper](https://arxiv.org/abs/2611.03526) | [code](https://github.com/arahmani1/library-of-layers)
 
 __End-to-End Context Compression at Scale__ \\
 Ang Li\*, <b>Sean McLeish\*</b>, Haozhe Chen\*, Nimit Kalra, Zaiqian Chen, Artem Gazizov, Venkata Anoop Suhas Kumar Morisetty, Bhavya Kailkhura, Harshitha Menon, Zhuang Liu, Brian R. Bartoldson, Tom Goldstein, Sanae Lotfi, Micah Goldblum and Pavel Izmailov \\
-_ICML 2026 Workshop on Structured Probabilistic Inference & Generative Modeling_ \\
+_ICLR 2027_ \\
 [paper](https://arxiv.org/abs/2606.09659) | [code](https://github.com/LeonLixyz/LCLM) | [Hugging Face](https://huggingface.co/latent-context)
 
 __Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence__ \\
